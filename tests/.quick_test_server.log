@@ -1,0 +1,18 @@
+
+> rvm-web3-pwa@0.1.0 dev
+> NODE_ENV=development next dev
+
+  ▲ Next.js 14.2.5
+  - Local:        http://localhost:3000
+  - Environments: .env.local
+
+ ✓ Starting...
+ ✓ Ready in 8.5s
+ ○ Compiling /api/test ...
+ ✓ Compiled /api/test in 3.6s (53 modules)
+ GET /api/test 200 in 32ms
+ ○ Compiling /api/smart-account/withdraw ...
+ GET /api/test 200 in 2619ms
+ ✓ Compiled /api/smart-account/withdraw in 6.8s (1180 modules)
+ ✓ Compiled (1578 modules)
+[?25h
